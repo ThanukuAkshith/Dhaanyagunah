@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="style.css">
     <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
@@ -19,7 +20,7 @@
             <a href="index.html" class="logo">
                 <!-- Replace src with your actual logo image later -->
                 <img src="./logo-Dhaanyagunah.png" alt="Logo"> 
-                Dhaanyagunah
+                Dhaanyaguah
             </a>
             <ul class="nav-links">
                 <li><a href="index.html" style="color: var(--earth-brown); font-weight:700;">Home</a></li>
@@ -36,11 +37,17 @@
         <div class="container grid-2">
             <div>
                 <h1>Modern Grain Drying for <br><span>Better Yields.</span></h1>
-                <p>Dhaanyagunah brings technology to the field. We provide advanced drying solutions to protect your harvest from moisture and mold.</p>
+                <p>Dhaanyaguah brings technology to the field. We provide advanced drying solutions to protect your harvest from moisture and mold.</p>
                 <a href="#about" class="btn">Why It Matters</a>
             </div>
             <div>
-                <img src="./logo-Dhaanyagunah.png" alt="Paddy Field">
+                <!-- Circular crop container: overflow:hidden clips the "Every Grain is Saved"
+                     caption baked into the bottom of the PNG. object-position: center top
+                     pins the logo to the top so only the caption overflows and gets cut. -->
+                <div style="position: relative; width: 100%; max-width: 360px; aspect-ratio: 1 / 1; border-radius: 50%; overflow: hidden; margin: 0 auto; background: #FDFBF7;">
+                    <img src="./logo-Dhaanyagunah.png" alt="Paddy Field"
+                         style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block;">
+                </div>
             </div>
         </div>
     </section>
@@ -51,7 +58,7 @@
             <div class="grid-2">
                 <!-- Left: About/Why Section -->
                 <div>
-                    <h2>Why Dhaanyagunah?</h2>
+                    <h2>Why Dhaanyaguah?</h2>
                     <img src="./image1.jpg" alt="">
                     <p>Revolutionize your crop drying with our low-cost, semi-automatic, portable, and simple Dhaanyagunah-Compact grain dryers. Enhance your grain drying process and Experience hassle-free drying like never before.</p>
                 </div>
@@ -103,6 +110,105 @@
                     <p>Combining automation with manual controls for ease of use and reliability.</p>
                 </div>
 
+                <!-- Feature 5 -->
+                <div class="card text-center">
+                    <div class="card-icon"><i class="fas fa-filter"></i></div>
+                    <h3>Inbuilt Dust Separation</h3>
+                    <p>Built-in separation system removes dust and impurities during drying, delivering cleaner, higher-quality grain with minimal effort.</p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="card text-center">
+                    <div class="card-icon"><i class="fas fa-sync-alt"></i></div>
+                    <h3>Automatic Loading &amp; Unloading</h3>
+                    <p>Automated loading and unloading of grain reduces manual labor, saving time and effort while ensuring consistent throughput.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTNERS SECTION -->
+    <section class="partners-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Partners</h2>
+                <p>Backed by leading incubators, academic institutions, and innovation hubs.</p>
+            </div>
+
+            <div class="partners-grid">
+                <!-- Partner 1 -->
+                <div class="partner-card">
+                    <img src="./Partners/acic-cbit.jpg" alt="ACIC CBIT logo" loading="lazy"
+                         onerror="this.classList.add('is-hidden'); this.nextElementSibling.classList.add('is-visible');">
+                    <span class="partner-name">ACIC CBIT</span>
+                </div>
+
+                <!-- Partner 2 -->
+                <div class="partner-card">
+                    <img src="./Partners/ALEAP.png" alt="ALEAP We-Hub logo" loading="lazy"
+                         onerror="this.classList.add('is-hidden'); this.nextElementSibling.classList.add('is-visible');">
+                    <span class="partner-name">ALEAP We-Hub</span>
+                </div>
+
+                <!-- Partner 3 -->
+               
+
+                <!-- Partner 4 -->
+                <div class="partner-card">
+                    <img src="./partners/stpi-guwahati.png" alt="STPI Guwahati logo" loading="lazy"
+                         onerror="this.classList.add('is-hidden'); this.nextElementSibling.classList.add('is-visible');">
+                    <span class="partner-name">STPI Guwahati</span>
+                </div>
+
+                <!-- Partner 5 -->
+                <div class="partner-card">
+                    <img src="./partners/Manage CIA.png" alt="MANAGE CIA logo" loading="lazy"
+                         onerror="this.classList.add('is-hidden'); this.nextElementSibling.classList.add('is-visible');">
+                    <span class="partner-name">MANAGE CIA</span>
+                </div>
+
+                <!-- Partner 6 -->
+                <div class="partner-card">
+                    <img src="./partners/AICTE IDEA LAB.jpg" alt="AICTE IDEA Lab logo" loading="lazy"
+                         onerror="this.classList.add('is-hidden'); this.nextElementSibling.classList.add('is-visible');">
+                    <span class="partner-name">AICTE IDEA Lab</span>
+                </div>
+
+                <!-- Partner 7 -->
+                <div class="partner-card">
+                    <img src="./partners/iic-cbit.png" alt="IIC CBIT logo" loading="lazy"
+                         onerror="this.classList.add('is-hidden'); this.nextElementSibling.classList.add('is-visible');">
+                    <span class="partner-name">IIC CBIT</span>
+                </div>
+
+                <!-- Partner 8 -->
+                <div class="partner-card">
+                    <img src="./partners/CBIT HYDERABAD.jpg" alt="CBIT Hyderabad logo" loading="lazy"
+                         onerror="this.classList.add('is-hidden'); this.nextElementSibling.classList.add('is-visible');">
+                    <span class="partner-name">CBIT Hyderabad</span>
+                </div>
+
+                <!-- Partner 9 -->
+                <div class="partner-card">
+                    <img src="./partners/DAINIK JAGRAN.jpg" alt="Dainik Jagran logo" loading="lazy"
+                         onerror="this.classList.add('is-hidden'); this.nextElementSibling.classList.add('is-visible');">
+                    <span class="partner-name">Dainik Jagran</span>
+                </div>
+
+                <!-- Partner 10 -->
+                <div class="partner-card">
+                    <img src="./partners/tbi-kiet.png" alt="TBI KIET logo" loading="lazy"
+                         onerror="this.classList.add('is-hidden'); this.nextElementSibling.classList.add('is-visible');">
+                    <span class="partner-name">TBI KIET</span>
+                </div>
+
+                <!-- Partner 11 -->
+                <div class="partner-card">
+                    <img src="./partners/BALA VIKAS.jpg" alt="Bala Vikasa logo" loading="lazy"
+                         onerror="this.classList.add('is-hidden'); this.nextElementSibling.classList.add('is-visible');">
+                    <span class="partner-name">Bala Vikasa</span>
+                </div>
             </div>
         </div>
     </section>
@@ -112,7 +218,7 @@
     <div class="container footer-grid">
         <!-- Brand Column -->
         <div class="footer-col">
-            <h3>Dhaanyagunah</h3>
+            <h3>Dhaanyaguah</h3>
             <p>Empowering farmers with technology to reduce post-harvest losses.</p>
         </div>
 
@@ -133,7 +239,7 @@
             <ul class="footer-links">
                 <li><i class="fas fa-map-marker-alt"></i>8-449, Main Road, Opposite Srinivasa Theatre, Mancherial, Dist: Mancherial, 504208 - TS. </li>
                 <li><i class="fas fa-phone"></i> 8328222498</li>
-                <li><i class="fas fa-envelope"></i> info@dhaanyagunah.com</li>
+                <li><i class="fas fa-envelope"></i> @dhaanyaguah.com</li>
             </ul>
         </div>
 
@@ -151,8 +257,8 @@
             <i class="fab fa-instagram"></i>
         </a>
         
-        <a href="https://x.com/dhaanyagunah" target="_blank" aria-label="Twitter">
-             <i class="fab fa-twitter"></i>
+        <a href="https://x.com/dhaanyagunah" target="_blank" aria-label="X">
+            <i class="fa-brands fa-x-twitter"></i>
         </a>
         
         <a href="https://www.linkedin.com/company/dhaanyagunah" target="_blank" aria-label="LinkedIn">
@@ -168,7 +274,7 @@
 
     </div>
     <div class="copyright">
-        &copy; 2023 Dhaanyagunah. All rights reserved.
+        &copy; 2023 Dhaanyaguah. All rights reserved.
     </div>
 </footer>
 
@@ -178,16 +284,16 @@
     <button class="drawer-close" onclick="closeDrawer()">&times;</button>
     
   <div class="logo-area">
-    <!-- Make sure to change the src to your actual logo file (e.g., ./logo.png) -->
-    <img src="./logo-Dhaanyagunah.png" alt="Annapoorna Logo" class="drawer-logo">
-    Annapoorna
-</div>
+        <!-- Circular logo only — no text label next to the image -->
+        <img src="./logo-Dhaanyagunah.png" alt="Annapoorna Logo" class="drawer-logo" style="width: 90px; height: 90px; border-radius: 50%; object-fit: cover; display: block; margin: 0 auto;">
+    </div>
         <h3>Annapoorna</h3>
         
         <!-- This text will blink -->
         <p class="blink-text">Coming Soon</p>
         
-        <a href="#" class="drawer-btn">Get Notified</a>
+        <!-- "Get Notified" now redirects to the Contact page -->
+        <a href="contact.html" class="drawer-btn">Get Notified</a>
     </div>
 </div>
 
