@@ -43,6 +43,7 @@ a {
     text-decoration: none;
     color: inherit;
     transition: 0.3s;
+    width: fit-content;
 }
 
 img {
@@ -219,27 +220,49 @@ section {
 }
 
 /* Decorative underline for the main heading */
-.about-mission h2::after {
-    content: '';
-    display: block;
-    width: 60px;
-    height: 3px;
-    background-color: var(--harvest-yellow);
-    margin-top: 10px;
-    border-radius: 2px;
+/* Two equal-width columns */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;   /* splits container 50/50 */
+    gap: 2rem;                        /* space between columns */
+    align-items: stretch;             /* makes both boxes equal height */
 }
 
-.about-mission h3 {
-    font-size: 2rem;
-    color: var(--earth-brown);
-    margin-bottom: 1.5rem;
+/* Stack heading, image, text inside each box */
+.grid-2 > div {
+    display: flex;
+    flex-direction: column;
 }
 
-.about-mission p {
-    font-size: 1.1rem;
-    color: var(--dark-brown);
-    line-height: 1.8;
-    opacity: 0.9;
+/* Make h2 and h3 look the same size */
+.grid-2 h2,
+.grid-2 h3 {
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Both images identical size */
+.grid-2 img {
+    width: 100%;
+    height: 250px;          /* change to your preferred height */
+    object-fit: cover;      /* crops image to fit, no distortion */
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+/* Equal, consistent text */
+.grid-2 p {
+    flex: 1;               /* stretches so both text blocks fill equal space */
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 768px) {
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* --- CARDS (Team & Services) --- */
